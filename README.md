@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/yashaarrtthh/DSA-Practice/tree/master/0001-two-sum) |
 | [0066-plus-one](https://github.com/yashaarrtthh/DSA-Practice/tree/master/0066-plus-one) |
 | [0136-single-number](https://github.com/yashaarrtthh/DSA-Practice/tree/master/0136-single-number) |
+| [0268-missing-number](https://github.com/yashaarrtthh/DSA-Practice/tree/master/0268-missing-number) |
 | [1480-running-sum-of-1d-array](https://github.com/yashaarrtthh/DSA-Practice/tree/master/1480-running-sum-of-1d-array) |
 | [1672-richest-customer-wealth](https://github.com/yashaarrtthh/DSA-Practice/tree/master/1672-richest-customer-wealth) |
 | [1920-build-array-from-permutation](https://github.com/yashaarrtthh/DSA-Practice/tree/master/1920-build-array-from-permutation) |
@@ -16,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/yashaarrtthh/DSA-Practice/tree/master/0001-two-sum) |
+| [0268-missing-number](https://github.com/yashaarrtthh/DSA-Practice/tree/master/0268-missing-number) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -33,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0009-palindrome-number](https://github.com/yashaarrtthh/DSA-Practice/tree/master/0009-palindrome-number) |
 | [0066-plus-one](https://github.com/yashaarrtthh/DSA-Practice/tree/master/0066-plus-one) |
+| [0268-missing-number](https://github.com/yashaarrtthh/DSA-Practice/tree/master/0268-missing-number) |
 ## Two Pointers
 |  |
 | ------- |
@@ -45,4 +48,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0136-single-number](https://github.com/yashaarrtthh/DSA-Practice/tree/master/0136-single-number) |
+| [0268-missing-number](https://github.com/yashaarrtthh/DSA-Practice/tree/master/0268-missing-number) |
+## Binary Search
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/yashaarrtthh/DSA-Practice/tree/master/0268-missing-number) |
+## Sorting
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/yashaarrtthh/DSA-Practice/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
