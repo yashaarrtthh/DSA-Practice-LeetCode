@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/yashaarrtthh/DSA-Practice/tree/master/0136-single-number) |
 | [0268-missing-number](https://github.com/yashaarrtthh/DSA-Practice/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/yashaarrtthh/DSA-Practice/tree/master/0283-move-zeroes) |
+| [0485-max-consecutive-ones](https://github.com/yashaarrtthh/DSA-Practice/tree/master/0485-max-consecutive-ones) |
 | [1480-running-sum-of-1d-array](https://github.com/yashaarrtthh/DSA-Practice/tree/master/1480-running-sum-of-1d-array) |
 | [1672-richest-customer-wealth](https://github.com/yashaarrtthh/DSA-Practice/tree/master/1672-richest-customer-wealth) |
 | [1920-build-array-from-permutation](https://github.com/yashaarrtthh/DSA-Practice/tree/master/1920-build-array-from-permutation) |
